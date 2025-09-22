@@ -19,4 +19,4 @@ if __name__ == "__main__":
     a = np.random.randn() 
     b = np.random.randn()
 
-    print(comm_princp_mul(a,b))
+    print("a * b - b * a =",comm_princp_mul(a,b)," hence proved that a × b = b × a")
